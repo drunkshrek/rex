@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reawakens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1a1a1a;
+      --secondary: #2c2c2c;
+      --accent: #cccccc;
+      --text-light: #ffffff;
+      --text-muted: #b0b0b0;
+      --highlight: #e0e0e0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom, #2c2c2c, #1a1a1a);
+      color: var(--text-light);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: var(--secondary);
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .logo {
+      height: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(255, 255, 255, 0.2);
+      margin-right: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex: 1;
+    }
+
+    nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      background: linear-gradient(to bottom, #2c2c2c, #1a1a1a);
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 0.8rem;
+      color: var(--highlight);
+      text-shadow: 0 0 5px #888888, 0 0 10px #444444, 0 0 15px #888888;
+      animation: flicker 2s infinite;
+    }
+
+    @keyframes flicker {
+      0% { opacity: 1; }
+      5% { opacity: 0.9; }
+      10% { opacity: 0.95; }
+      15% { opacity: 0.85; }
+      20% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: var(--text-muted);
+      text-shadow: 0 0 5px #777777;
+    }
+
+    .perks {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      padding: 2rem 1.5rem;
+      background: linear-gradient(to bottom, #2c2c2c, #1a1a1a);
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 10px rgba(200, 200, 200, 0.2);
+      border: 1px solid var(--accent);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .contacts {
+      padding: 3rem 1.5rem;
+      background: #1a1a1a;
+      border-top: 2px solid var(--accent);
+      text-align: center;
+    }
+
+    .contacts h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: var(--highlight);
+    }
+
+    .contact-card {
+      display: inline-block;
+      background: var(--secondary);
+      border: 1px solid var(--accent);
+      padding: 1rem 2rem;
+      margin: 0.5rem;
+      border-radius: 0.75rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .contact-card a {
+      color: var(--text-light);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    .contact-card a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: var(--secondary);
+      border-top: 2px solid var(--accent);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      position: relative;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="rex-logo.png" alt="Rex Logo" class="logo">
+    <nav>
+      <a href="#">Home</a>
+      <a href="#contacts">Contacts</a>
+      <a href="staff.html">Staff</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Reawakens</h2>
+    <p>Truly an ethereal place for the Minecraft Community.</p>
+  </section>
+
+  <section class="perks">
+    <div class="card">
+      <h3>Top-Notch Guild</h3>
+      <p>Join forces with top-tier talent across the globe. Only the best get in.</p>
+    </div>
+    <div class="card">
+      <h3>Giveaways</h3>
+      <p>Participate in regular giveaways, rewards, and surprise events for the community.</p>
+    </div>
+    <div class="card">
+      <h3>Active</h3>
+      <p>Need help or a teammate? Our community has your back, always.</p>
+    </div>
+    <div class="card">
+      <h3>Staff Members</h3>
+      <p>Meet the powerful minds behind Reawakens. Moderators, admins, and visionaries.</p>
+    </div>
+    <div class="card">
+      <h3>Dedicated Team</h3>
+      <p>Our staff work around the clock to keep the community safe, thriving and also fun.</p>
+    </div>
+    <div class="card">
+      <h3>Event Coordinators</h3>
+      <p>Creators of epic Minecraft events, challenges, and exclusive guild missions.</p>
+    </div>
+  </section>
+
+  <section id="contacts" class="contacts">
+    <h2>Contacts</h2>
+    <div class="contact-card">
+      <a href="https://discord.gg/FkDqj9dR2a" target="_blank">Discord</a>
+    </div>
+    <div class="contact-card">
+      <a href="https://blocksmc.com/guild/Reawakens" target="_blank">BlocksMC Guild Page</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Reawakens</p>
+  </footer>
+</body>
+</html>
